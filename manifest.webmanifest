@@ -1,0 +1,20 @@
+{
+  "name": "Saç & Sağlık Takip",
+  "short_name": "Sağlık Takip",
+  "description": "Saçkıran ve sağlık takibi: fotoğraflı saçkıran kaydı, ilaç hatırlatıcı, belirti günlüğü ve doktor notları. Tüm veriler cihazda saklanır.",
+  "lang": "tr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f6",
+  "theme_color": "#0d9488",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
